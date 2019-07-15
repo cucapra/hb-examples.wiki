@@ -6,4 +6,4 @@ Here are some ideas for improvements to the HB infrastructure that would improve
 - Header files that actually work out of the box on other systems, including macOS, for convenient local development. Even if we can't compile things locally to RISC-V, being able to compile them just to check types and such would be good.
 - A less confusing way to set up `bsg_tile_group_barrier`, which needs to be used for _every_ kernel to signal completion (?).
 - Avoid the need to define `bsg_tiles_X` and `bsg_tiles_Y` at device-code compile time. Also `bsg_group_size` (not exactly sure what this is).
-- A conventional `printf` mechanism. Currently, printing too many characters can cause a FIFO hardware overflow (https://github.com/bespoke-silicon-group/bsg_f1/issues/338). 
+- A more conventional `printf` mechanism. Currently, printing too many characters can cause a FIFO hardware overflow (https://github.com/bespoke-silicon-group/bsg_f1/issues/338). 

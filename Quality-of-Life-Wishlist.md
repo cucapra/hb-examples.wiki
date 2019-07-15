@@ -7,3 +7,4 @@ Here are some ideas for improvements to the HB infrastructure that would improve
 - A less confusing way to set up `bsg_tile_group_barrier`, which needs to be used for _every_ kernel to signal completion (?).
 - Avoid the need to define `bsg_tiles_X` and `bsg_tiles_Y` at device-code compile time. Also `bsg_group_size` (not exactly sure what this is).
 - A more conventional `printf` mechanism. Currently, printing too many characters can cause a FIFO hardware overflow (https://github.com/bespoke-silicon-group/bsg_f1/issues/338). 
+- Dynamic checking (in a debug mode or similar?) that `bsg_remote_{load/store}` are not called with non-word-aligned pointers, since this indicates programmer error. 
